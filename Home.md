@@ -23,3 +23,6 @@ Changelog:
 - Added a model
 - Shifted stuff to cope with model
 - Sky is now grey?
+
+23/04/2017 Changes : 
+- mesh now has hitbox
